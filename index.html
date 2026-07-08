@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>潘文洁 | Portfolio</title>
+  <meta name="description" content="潘文洁的个人作品集 — Industrial Design & UI/UX Design | 2021-2026">
+  <meta property="og:title" content="潘文洁 | Portfolio">
+  <meta property="og:description" content="潘文洁的个人作品集 — Industrial Design & UI/UX Design">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="icon" href="favicon.ico" sizes="any">
+</head>
+
+<body>
+
+  <!-- Global texture overlay — grain for material quality -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Ambient cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       1. Sticky Navigation
+       ============================================================ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="主导航">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="回到顶部">PWJ</a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="切换菜单" aria-expanded="false">
+        <span></span>
+      </button>
+
+      <div class="nav__links" id="navLinks" role="menubar">
+        <a href="#hero" class="nav__link" role="menuitem">Home</a>
+        <a href="#about" class="nav__link" role="menuitem">About</a>
+        <a href="#works" class="nav__link" role="menuitem">Works</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============================================================
+         2. Hero Section
+         ============================================================ -->
+    <section class="hero" id="hero" aria-label="首屏介绍">
+
+      <!-- Decorative orbital rings — three-layer depth -->
+      <div class="hero__ring hero__ring--outer" aria-hidden="true"></div>
+      <div class="hero__ring hero__ring--inner" aria-hidden="true"></div>
+      <div class="hero__ring hero__ring--accent" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <h1 class="hero__supertitle">Portfolio</h1>
+        <div class="hero__divider" aria-hidden="true"></div>
+        <p class="hero__years">2021 — 2026</p>
+        <p class="hero__role">Industrial Design &nbsp;|&nbsp; UI/UX Design</p>
+        <p class="hero__name">潘文洁</p>
+        <div class="hero__contact">
+          <span class="hero__contact-item">电话：157-0011-4866</span>
+          <span class="separator" aria-hidden="true">·</span>
+          <span class="hero__contact-item">邮箱：panwenjie1009@163.com</span>
+          <span class="separator" aria-hidden="true">·</span>
+          <span class="hero__contact-item">微信：panpanpan3039</span>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. About Section
+         ============================================================ -->
+    <section class="about section" id="about" aria-label="个人信息">
+
+      <header class="about__header reveal">
+        <h2 class="about__title">About Me</h2>
+        <div class="about__title-line" aria-hidden="true"></div>
+      </header>
+
+      <div class="container">
+
+        <!-- Bio row -->
+        <div class="about__bio reveal">
+          <div class="about__avatar">
+            <img src="assets/images/avatar.png" alt="潘文洁的头像" loading="lazy">
+          </div>
+          <div class="about__bio-content">
+            <h3>潘文洁</h3>
+            <p>
+              工业设计与数字体验设计的交叉探索者。专注于将产品思维融入界面设计，
+              在实体与虚拟之间寻找表达的一致性，致力于创造兼具功能性与审美张力的作品。
+            </p>
+          </div>
+        </div>
+
+        <!-- Three-column info cards -->
+        <div class="about__grid reveal-stagger">
+
+          <!-- Skills Card -->
+          <article class="about__card">
+            <h3 class="about__card-title">Skills</h3>
+            <div class="skills__list">
+              <span class="skills__tag">Figma</span>
+              <span class="skills__tag">Sketch</span>
+              <span class="skills__tag">Blender</span>
+              <span class="skills__tag">Rhino</span>
+              <span class="skills__tag">Keyshot</span>
+              <span class="skills__tag">Adobe Suite</span>
+              <span class="skills__tag">HTML/CSS</span>
+              <span class="skills__tag">Prototyping</span>
+            </div>
+          </article>
+
+          <!-- Education Card -->
+          <article class="about__card">
+            <h3 class="about__card-title">Education</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <p class="timeline__role">交互设计 · 硕士</p>
+                <p class="timeline__org">华东师范大学</p>
+                <p class="timeline__date">2025.09 — 至今</p>
+                <p class="timeline__detail">通过系统学习掌握了产品设计方法论、用户体验研究与需求分析能力，具备创新设计能力。</p>
+              </div>
+              <div class="timeline__item">
+                <p class="timeline__role">工业设计 · 学士</p>
+                <p class="timeline__org">浙江工业大学</p>
+                <p class="timeline__date">2021.09 — 2025.07</p>
+                <p class="timeline__detail">GPA：3.8/4.0（top 10%）<br>浙江省省政府奖学金、校级奖学金、校级优秀学生荣誉称号、校级优秀团干<br>相关课程：《程序设计基础C》《产品用户调研》《交互设计方法》《人机工程学》</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Work Card -->
+          <article class="about__card">
+            <h3 class="about__card-title">Experience</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <p class="timeline__role">产品经理实习生</p>
+                <p class="timeline__org">蔚来</p>
+                <p class="timeline__date">2026.03 — 2026.06</p>
+              </div>
+              <div class="timeline__item">
+                <p class="timeline__role">交互设计实习生</p>
+                <p class="timeline__org">西门子（中国）</p>
+                <p class="timeline__date">2025.11 — 2026.03</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" aria-hidden="true">
+
+    <!-- ============================================================
+         4. Works Section
+         ============================================================ -->
+    <section class="works section section--cool" id="works" aria-label="作品展示">
+
+      <header class="works__header reveal">
+        <h2 class="works__title">Featured Works</h2>
+        <div class="works__title-line" aria-hidden="true"></div>
+      </header>
+
+      <div class="container">
+        <div class="works__grid reveal-stagger">
+
+          <!-- Project Card 1 -->
+          <a href="projects/project-1.html" class="works__card">
+            <div class="works__card-thumb">
+              <div class="works__card-thumb__bg" aria-hidden="true">
+                <img src="assets/images/project-1.png" alt="" loading="lazy">
+              </div>
+              <div class="works__card-thumb__img">
+                <img src="assets/images/project-1.png" alt="T-Stain 船舶维护涂装爬壁机器人" loading="lazy">
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">T-Stain</h3>
+              <p class="works__card-desc">船舶一体化维护涂装机器人</p>
+            </div>
+          </a>
+
+          <!-- Project Card 2 -->
+          <a href="projects/project-2.html" class="works__card">
+            <div class="works__card-thumb">
+              <div class="works__card-thumb__bg" aria-hidden="true">
+                <img src="assets/images/project-2.png" alt="" loading="lazy">
+              </div>
+              <div class="works__card-thumb__img">
+                <img src="assets/images/project-2.png" alt="Mei-share 莓莓易养 认养模式下新农业服务系统" loading="lazy">
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">Mei-share</h3>
+              <p class="works__card-desc">认养模式下新农业服务系统</p>
+            </div>
+          </a>
+
+          <!-- Project Card 3 -->
+          <a href="projects/project-3.html" class="works__card">
+            <div class="works__card-thumb">
+              <div class="works__card-thumb__bg" aria-hidden="true">
+                <img src="assets/images/project-3.png" alt="" loading="lazy">
+              </div>
+              <div class="works__card-thumb__img">
+                <img src="assets/images/project-3.png" alt="W-AID 智能伤口处理仪器" loading="lazy">
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">W-AID</h3>
+              <p class="works__card-desc">智能伤口处理仪器</p>
+            </div>
+          </a>
+
+          <!-- Project Card 4 -->
+          <a href="projects/project-4.html" class="works__card">
+            <div class="works__card-thumb">
+              <div class="works__card-thumb__bg" aria-hidden="true">
+                <img src="assets/images/project-4.png" alt="" loading="lazy">
+              </div>
+              <div class="works__card-thumb__img">
+                <img src="assets/images/project-4.png" alt="RearCare 童宠后座看护设备" loading="lazy">
+              </div>
+            </div>
+            <div class="works__card-body">
+              <h3 class="works__card-title">RearCare</h3>
+              <p class="works__card-desc">童宠后座看护设备</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       5. Footer
+       ============================================================ -->
+  <footer class="footer section--cool" role="contentinfo">
+    <div class="container">
+      <div class="footer__social">
+        <a href="#" class="footer__social-link" aria-label="Behance">Behance</a>
+        <a href="#" class="footer__social-link" aria-label="GitHub">GitHub</a>
+        <a href="#" class="footer__social-link" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:panwenjie1009@163.com" class="footer__social-link" aria-label="邮箱">Email</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 潘文洁. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="scripts/main.js"></script>
+</body>
+</html>
